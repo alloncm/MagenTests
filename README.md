@@ -16,13 +16,7 @@ You should see 5 green squares and 3 half grren and half blue squares with no re
 
 #### Expected results:
 
-Screnshoot from Orignal CGB hardware
-
-![image](images/hardware_screenshot.jpg)
-
-#### Original hardware
-
-Special thanks to [ISSOtm](https://github.com/ISSOtm) for running this test rom on original hardware, verifying it actually works and screenshoting the result.
+![image](images/bgb_color_bg_oam_priority.png)
 
 ## ColorOamInternalPriority
 
@@ -36,7 +30,7 @@ You should see 2 pairs of rectangles connected or touching each other.
 
 #### Expected result
 
-![image](images/oam_internal_priority_expected_sameboy.png)
+![image](images/sameboy_oam_internal_priority_expected.png)
 
 ## Vram DMA HBlank mode
 
@@ -56,7 +50,7 @@ Errors
 
 #### Expected result
 
-![image](images/expected_green_screen.png)
+<img src="images/expected_green_screen.png" width="160" height="144">
 
 ## KEY0 (CPU mode register) Lock After Boot
 
@@ -80,7 +74,7 @@ The screen should be all green! (White On DMG)
 
 #### Expected result
 
-![image](images/expected_green_screen.png)
+<img src="images/expected_green_screen.png" width="160" height="144">
 
 ## MBC1/3/5 out of bounds RAM access
 
@@ -94,4 +88,10 @@ The screen should be all green! (White On DMG)
 
 #### Expected result
 
-![image](images/expected_green_screen.png)
+<img src="images/expected_green_screen.png" width="160" height="144">
+
+## Original hardware
+
+Special thanks to [ISSOtm](https://github.com/ISSOtm) and [AlexSutila](https://github.com/AlexSutila) for running the tests on original hardware, verifying they actually works and screenshoting the result.
+
+Hardware screenshoots are at [images/hardware folder](images/hardware/)
